@@ -18,11 +18,7 @@ def check_time(func):
         return result
     return wrapper
 
-@check_time
-def hello_world():
-    print("Hello World")
-    # time.sleep(5)
-    print("Hello World1")
 
 
-hello_world()
+
+# hello_world()
